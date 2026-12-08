@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="A digital portfolio showcasing four professional and technical communication outputs.">
+<title>Communication Portfolio | Jordan Reyes</title>
+<style>
+:root{
+  --ink:#202b35;--muted:#65727d;--paper:#f7f5ef;--white:#fff;
+  --navy:#17324d;--teal:#287c78;--gold:#d7a84b;--line:#e5e2d9;
+  --soft:#edf3f1;--shadow:0 16px 40px rgba(23,50,77,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:inherit}
+.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+header{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+header:after{content:"";position:absolute;width:430px;height:430px;border:1px solid rgba(255,255,255,.13);border-radius:50%;right:-120px;top:-210px;box-shadow:0 0 0 45px rgba(255,255,255,.035),0 0 0 90px rgba(255,255,255,.025)}
+nav{height:76px;display:flex;align-items:center;justify-content:space-between;position:relative;z-index:2}
+.brand{font-weight:800;letter-spacing:.08em;font-size:.83rem;text-transform:uppercase}
+.navlinks{display:flex;gap:24px}
+.navlinks a{text-decoration:none;color:#dce6ec;font-size:.9rem}
+.navlinks a:hover{color:#fff}
+.hero{padding:76px 0 88px;position:relative;z-index:1;max-width:760px}
+.eyebrow{color:#e7c77f;text-transform:uppercase;letter-spacing:.17em;font-size:.75rem;font-weight:800}
+h1{font-size:clamp(2.5rem,6vw,5rem);line-height:1.04;letter-spacing:-.055em;margin:18px 0 20px}
+.hero p{font-size:1.12rem;color:#d7e0e7;max-width:650px;margin:0}
+.hero-meta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.pill{border:1px solid rgba(255,255,255,.25);border-radius:99px;padding:7px 13px;font-size:.8rem;color:#edf2f5}
+main{padding:70px 0 90px}
+.section-intro{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:28px}
+.kicker{color:var(--teal);font-size:.76rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+h2{font-size:clamp(1.8rem,4vw,2.65rem);line-height:1.1;letter-spacing:-.04em;margin:8px 0}
+.section-intro p{color:var(--muted);max-width:440px;margin:0}
+.overview{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:34px 0 70px}
+.stat{background:var(--white);border:1px solid var(--line);padding:20px;border-radius:15px}
+.stat strong{display:block;font-size:1.8rem;color:var(--navy);line-height:1.2}
+.stat span{font-size:.83rem;color:var(--muted)}
+.output{margin:0 0 30px;background:var(--white);border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:var(--shadow);scroll-margin-top:25px}
+.output-head{padding:27px 32px;background:linear-gradient(110deg,#eef4f2,#f7f6f1);display:flex;gap:20px;align-items:center}
+.number{width:48px;height:48px;border-radius:14px;background:var(--navy);color:#fff;display:grid;place-items:center;font-weight:800;flex:none}
+.output-head h3{font-size:1.45rem;letter-spacing:-.025em;margin:0}
+.output-head p{margin:3px 0 0;color:var(--muted);font-size:.9rem}
+.output-body{padding:28px 32px 32px}
+.context{background:#f8f8f5;border-left:3px solid var(--gold);padding:13px 17px;margin:0 0 24px;color:#4e5b64;font-size:.92rem}
+h4{margin:25px 0 12px;color:var(--navy);font-size:1rem}
+h4:first-child{margin-top:0}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.mini{border:1px solid var(--line);border-radius:13px;padding:17px;background:#fff}
+.mini h5{font-size:.92rem;margin:0 0 8px;color:var(--teal)}
+.mini p{margin:0;color:#4d5962;font-size:.91rem}
+.document{border:1px solid var(--line);border-radius:13px;padding:22px 24px;margin-top:13px;background:#fff}
+.doc-label{font-size:.7rem;text-transform:uppercase;letter-spacing:.12em;color:var(--teal);font-weight:800}
+.document h5{font-size:1.08rem;margin:8px 0;color:var(--navy)}
+.document p{margin:8px 0;color:#3e4b55}
+.document ul,.document ol{padding-left:22px;margin:10px 0}
+.document li{padding:3px 0}
+.meta-line{font-size:.88rem;color:var(--muted)}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:.9rem}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line)}
+th{background:#f2f5f3;color:var(--navy)}
+.revision{margin-top:20px;padding:14px 17px;background:var(--soft);border-radius:12px;color:#40534f;font-size:.9rem}
+.revision strong{color:var(--teal)}
+footer{background:#132b41;color:#d6e0e7;padding:35px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;align-items:center}
+footer p{margin:0;font-size:.85rem}
+.top{color:#fff;text-decoration:none;font-size:.85rem;border-bottom:1px solid #8fa4b4;padding-bottom:3px}
+@media(max-width:760px){
+ .navlinks{gap:12px}.navlinks a{font-size:.78rem}
+ .hero{padding:58px 0 68px}
+ .overview{grid-template-columns:repeat(2,1fr)}
+ .section-intro{display:block}.section-intro p{margin-top:10px}
+ .output-head,.output-body{padding-left:20px;padding-right:20px}
+ .grid2{grid-template-columns:1fr}
+ footer .wrap{display:block}footer .top{display:inline-block;margin-top:15px}
+}
+@media(max-width:430px){.brand{font-size:.7rem}.navlinks{gap:9px}.navlinks a{font-size:.7rem}.wrap{width:min(100% - 28px,1120px)}}
+</style>
+</head>
+<body>
+<header id="top">
+  <div class="wrap">
+    <nav aria-label="Main navigation">
+      <div class="brand">Digital Portfolio</div>
+      <div class="navlinks">
+        <a href="#about">Overview</a><a href="#outputs">Outputs</a><a href="#reflection">Reflection</a>
+      </div>
+    </nav>
+    <section class="hero" id="about">
+      <div class="eyebrow">E-Portfolio · Outputs 1–4</div>
+      <h1>Communication<br>with purpose.</h1>
+      <p>A collection of professional and technical communication tasks—from workplace correspondence to clear instructions and a practical project proposal.</p>
+      <div class="hero-meta">
+        <span class="pill">Professional Correspondence</span>
+        <span class="pill">Technical Writing</span>
+        <span class="pill">Instructional Writing</span>
+        <span class="pill">Project Proposal</span>
+      </div>
+    </section>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="section-intro">
+    <div><div class="kicker">Portfolio at a glance</div><h2>Four outputs, one skill set.</h2></div>
+    <p>Each output demonstrates how audience, purpose, organization, and tone shape effective communication.</p>
+  </section>
+  <div class="overview">
+    <div class="stat"><strong>01</strong><span>Professional correspondence</span></div>
+    <div class="stat"><strong>02</strong><span>Technical description</span></div>
+    <div class="stat"><strong>03</strong><span>Instructional document</span></div>
+    <div class="stat"><strong>04</strong><span>Project proposal</span></div>
+  </div>
+
+  <section id="outputs">
+    <article class="output" id="output1">
+      <div class="output-head"><div class="number">01</div><div><h3>Professional Correspondence Set</h3><p>Memo · Professional email · Announcement</p></div></div>
+      <div class="output-body">
+        <p class="context"><strong>Audience and purpose:</strong> The memo informs all instructors of the new attendance system. The email asks Mr. Cruz for a missing course outline. The announcement invites all staff to the orientation.</p>
+        <h4>Prewriting plan</h4>
+        <div class="grid2">
+          <div class="mini"><h5>Memo</h5><p><b>Reader:</b> All instructors<br><b>Goal:</b> Inform<br><b>Key details:</b> Digital attendance starts next week; attend orientation<br><b>Tone:</b> Formal, direct</p></div>
+          <div class="mini"><h5>Email</h5><p><b>Reader:</b> Mr. Paolo Cruz<br><b>Goal:</b> Request the Digital Productivity Tools outline, due December 10<br><b>Tone:</b> Polite, firm</p></div>
+          <div class="mini"><h5>Announcement</h5><p><b>Reader:</b> All staff<br><b>Goal:</b> Invite<br><b>Key details:</b> Friday, December 11, 10:00 AM, Room 302<br><b>Tone:</b> Clear, brief</p></div>
+          <div class="mini"><h5>Revision focus</h5><p>Use professional language, exact dates and deadlines, specific subject lines, and standard document formats.</p></div>
+        </div>
+        <h4>Final documents</h4>
+        <div class="document">
+          <div class="doc-label">Final · Memo</div>
+          <p><b>To:</b> All Instructors<br><b>From:</b> Jordan Reyes, Administrative Assistant<br><b>Date:</b> December 9, 2026<br><b>Subject:</b> New Digital Attendance System Starting December 14</p>
+          <p>AstraTech Learning Hub will implement a new digital attendance system starting Monday, December 14, 2026. All instructors are expected to use it to record class attendance. A demonstration will be held on Friday, December 11, at 10:00 AM in Room 302. Please attend and bring any questions so that you are ready to use the system on its first day.</p>
+        </div>
+        <div class="document">
+          <div class="doc-label">Final · Professional email</div>
+          <h5>Updated Course Outline for Digital Productivity Tools Due December 10</h5>
+          <p>Dear Mr. Cruz,</p>
+          <p>I am writing to request your updated course outline for the Digital Productivity Tools course, which is due tomorrow, Thursday, December 10.</p>
+          <p>We have not yet received your copy. Please send it as a reply to this email by the end of the day tomorrow so that we can prepare for the upcoming training cycle. If you expect any difficulty meeting the deadline, kindly let me know today.</p>
+          <p>Thank you for your attention to this request.</p>
+          <p>Sincerely,<br>Jordan Reyes<br>Administrative Assistant, AstraTech Learning Hub</p>
+        </div>
+        <div class="document">
+          <div class="doc-label">Final · Announcement</div>
+          <h5>Orientation on the New Digital Attendance System</h5>
+          <p><b>Audience:</b> All AstraTech Learning Hub staff<br><b>Purpose:</b> To demonstrate how the new system works before it starts</p>
+          <ul><li><b>What:</b> Short orientation briefing</li><li><b>When:</b> Friday, December 11, 2026, 10:00 AM</li><li><b>Where:</b> Room 302</li><li><b>Why:</b> The system will be used starting Monday, December 14</li></ul>
+          <p><b>Action required:</b> Please arrive a few minutes early and prepare any questions.</p>
+        </div>
+        <div class="revision"><strong>Revision note:</strong> I replaced casual greetings with professional ones, added exact dates and deadlines, made each subject line specific, and arranged the details under standard memo, email and announcement formats.</div>
+      </div>
+    </article>
+
+    <article class="output" id="output2">
+      <div class="output-head"><div class="number">02</div><div><h3>Technical Description</h3><p>AirNote Digital Pen · Purpose, components, operation, and users</p></div></div>
+      <div class="output-body">
+        <p class="context"><strong>Context:</strong> For new student interns at Harborview University. The description explains the device in plain language, part by part.</p>
+        <h4>Prewriting</h4>
+        <div class="grid2">
+          <div class="mini"><h5>Subject and reader</h5><p><b>Subject:</b> AirNote Digital Pen<br><b>Reader:</b> Interns with varied technical backgrounds</p></div>
+          <div class="mini"><h5>Organization</h5><p><b>Parts:</b> Ink tip, motion sensor, wireless transmitter<br><b>Order:</b> Purpose, parts, operation, users</p></div>
+        </div>
+        <div class="document">
+          <div class="doc-label">Final · Technical description</div>
+          <h5>Title of Object: AirNote Digital Pen</h5>
+          <p><b>Purpose:</b> The AirNote Digital Pen is a writing device that converts handwritten notes into editable digital text, reducing the need to retype them.</p>
+          <h4>Key Components</h4>
+          <ol><li><b>Ink tip:</b> writes on paper like an ordinary pen.</li><li><b>Motion sensor:</b> records the movement of the pen as the user writes.</li><li><b>Wireless transmitter:</b> sends the recorded strokes to a paired phone, tablet or computer.</li></ol>
+          <h4>How it works / Function</h4>
+          <p>First, the user charges the pen and pairs it with the AirNote application. As the user writes, the sensor tracks each stroke. The transmitter then sends this data to the application, which uses handwriting recognition to change the strokes into typed text. Finally, the user reviews, corrects, saves or shares the file. Clear handwriting generally produces more accurate results. If text does not appear, check the battery and the wireless connection.</p>
+          <h4>Primary Users / Applications</h4>
+          <p>Students, instructors and office staff use the pen for lecture notes, meeting records and brainstorming.</p>
+        </div>
+        <div class="revision"><strong>Revision note:</strong> I removed informal words, named each component and its function, explained the process in order and added a basic troubleshooting tip for interns.</div>
+      </div>
+    </article>
+
+    <article class="output" id="output3">
+      <div class="output-head"><div class="number">03</div><div><h3>Instructional Document</h3><p>How to Submit an Assignment on EduLink Portal</p></div></div>
+      <div class="output-body">
+        <p class="context"><strong>Context:</strong> For first-year students at Lakeshore Polytechnic University. The instructions use numbered steps and command verbs.</p>
+        <h4>Prewriting</h4>
+        <div class="grid2">
+          <div class="mini"><h5>Topic and user</h5><p><b>Topic:</b> Submitting an assignment on EduLink Portal<br><b>User:</b> Students new to online platforms</p></div>
+          <div class="mini"><h5>Requirements and common errors</h5><p><b>Needed:</b> Account, internet, finished file<br><b>Common errors:</b> Wrong file, wrong course, forgetting to click Submit</p></div>
+        </div>
+        <div class="document">
+          <div class="doc-label">Final · Step-by-step instructions</div>
+          <h5>How to Submit an Assignment on EduLink Portal</h5>
+          <p><b>Purpose Statement:</b> These instructions help first-year students upload and submit an assignment correctly.</p>
+          <h4>Pre-requirements</h4>
+          <ul><li>Your EduLink username and password</li><li>A stable internet connection</li><li>Your finished file in the format your instructor requires</li></ul>
+          <h4>Steps</h4>
+          <ol>
+            <li>Save your file with a clear name, such as <b>Surname_Course_Activity1</b>.</li>
+            <li>Open your browser and go to the EduLink Portal.</li>
+            <li>Log in with your university account.</li>
+            <li>Select the correct course from your dashboard.</li>
+            <li>Open the Assignments section and choose the activity.</li>
+            <li>Read the instructions, deadline and accepted file types.</li>
+            <li>Click Add Submission, then upload your file.</li>
+            <li>Check that the file name shown is correct.</li>
+            <li>Click Submit and confirm if asked. <b>Warning:</b> a saved draft may not count as submitted.</li>
+            <li>Verify that the status reads Submitted, then take a screenshot.</li>
+          </ol>
+          <p><b>Expected result:</b> Your file appears under the assignment with a Submitted status.</p>
+          <h4>Troubleshooting / Notes</h4>
+          <ul><li>If the upload fails, check your connection and the file size.</li><li>If you uploaded the wrong file, replace it before the deadline if editing is allowed.</li><li>For other problems, contact the Digital Learning Support Center.</li></ul>
+        </div>
+        <div class="revision"><strong>Revision note:</strong> I expanded 6 vague steps into 10 specific ones, added requirements, a warning and troubleshooting advice, and began each step with a command verb.</div>
+      </div>
+    </article>
+
+    <article class="output" id="output4">
+      <div class="output-head"><div class="number">04</div><div><h3>Project Proposal</h3><p>Improving Campus Waste Management</p></div></div>
+      <div class="output-body">
+        <p class="context"><strong>Context:</strong> For school administrators. The proposal moves from problem to solution to persuade them to approve a pilot.</p>
+        <h4>Prewriting</h4>
+        <div class="grid2">
+          <div class="mini"><h5>Problem</h5><p>Mixed and overflowing trash on campus.</p></div>
+          <div class="mini"><h5>Causes</h5><p>Few labeled bins, low awareness, and no monitoring.</p></div>
+          <div class="mini"><h5>Proposed solution</h5><p>Segregation stations, an information campaign, and student monitors.</p></div>
+          <div class="mini"><h5>Proposal goal</h5><p>Present a practical one-semester pilot for administrative approval.</p></div>
+        </div>
+        <div class="document">
+          <div class="doc-label">Final · Project proposal</div>
+          <h5>Improving Campus Waste Management</h5>
+          <h4>I. Introduction / Background</h4>
+          <p>A clean campus supports health, comfort and learning. Republic Act 9003, the Ecological Solid Waste Management Act of 2000, promotes waste segregation at source, and schools can model this practice.</p>
+          <h4>II. Problem Statement</h4>
+          <p>Recyclable, biodegradable and residual wastes are often mixed on campus. Limited labeled bins, low awareness and irregular monitoring can lead to litter, overflowing bins and lost recyclables.</p>
+          <h4>III. Purpose / Objectives</h4>
+          <ul><li>Place clearly labeled segregation bins in high-traffic areas</li><li>Inform students and staff about proper segregation</li><li>Reduce mixed waste in pilot areas by 30% within one semester</li></ul>
+          <h4>IV. Proposed Solution</h4>
+          <p>Pilot a program with color-coded stations, simple picture signs, a short orientation and volunteer student monitors.</p>
+          <h4>V. Implementation Plan</h4>
+          <table><thead><tr><th>Period</th><th>Activity</th></tr></thead><tbody>
+            <tr><td>Weeks 1–2</td><td>Audit current waste and choose station locations</td></tr>
+            <tr><td>Weeks 3–4</td><td>Install bins and signs; train monitors</td></tr>
+            <tr><td>Week 5</td><td>Launch the campaign</td></tr>
+            <tr><td>Weeks 6–16</td><td>Monitor and weigh waste weekly</td></tr>
+            <tr><td>Weeks 17–18</td><td>Compare results and report</td></tr>
+          </tbody></table>
+          <h4>VI. Resources Needed <span class="meta-line">(estimates to be confirmed by canvassing)</span></h4>
+          <table><thead><tr><th>Item</th><th>Estimated cost</th></tr></thead><tbody>
+            <tr><td>5 sets of segregation bins</td><td>₱15,000</td></tr>
+            <tr><td>Signs and posters</td><td>₱2,000</td></tr>
+            <tr><td>Weighing scale, gloves and supplies</td><td>₱3,000</td></tr>
+            <tr><th>Total</th><th>₱20,000</th></tr>
+          </tbody></table>
+          <h4>VII. Expected Outcomes</h4>
+          <p>The program is expected to produce cleaner shared spaces, better segregation habits, more recovered recyclables and data for future planning.</p>
+          <h4>VIII. Recommendation</h4>
+          <p>It is recommended that the administration approve a one-semester pilot and expand it if the results meet the objectives.</p>
+        </div>
+        <div class="revision"><strong>Revision note:</strong> I made the problem specific, added a legal basis, measurable objectives, a timeline and a budget, and changed casual wording to a formal tone.</div>
+      </div>
+    </article>
+  </section>
+
+  <section id="reflection" style="padding:38px 0 8px">
+    <div class="kicker">Closing note</div>
+    <h2>Purposeful writing makes information work.</h2>
+    <p style="max-width:760px;color:var(--muted)">Across these four outputs, the writing develops from identifying the reader and goal to organizing information in a format that readers can use. The portfolio highlights the value of clear language, appropriate tone, specific details, and thoughtful revision.</p>
+  </section>
+</main>
+<footer><div class="wrap"><p>Digital E-Portfolio · Outputs 1–4</p><a class="top" href="#top">Back to top ↑</a></div></footer>
+</body>
+</html>
